@@ -1,0 +1,832 @@
+{
+ "_about": "Firm-level seed list for the Aikido SEA radar. Public, firm-level facts only, no personal data. scale_band (1-5) is an analyst judgment of regional engineering headcount from each firm's public profile, not a reported figure. regime is the main compliance pressure. Triggers carry the public source and date they came from; where a source gives only a month, the 15th is used. aikido_status 'customer_named' = named by Aikido or in press as a customer.",
+ "accounts": [
+  {
+   "id": "grab",
+   "name": "Grab",
+   "market": "SG",
+   "segment": "digital_native",
+   "scale_band": 5,
+   "aikido_status": "prospect",
+   "regime": "listed",
+   "news_query": "Grab",
+   "notes": "Super-app with large engineering hubs across SEA; likely strong in-house security team. Enterprise motion."
+  },
+  {
+   "id": "sea",
+   "name": "Sea Ltd (Shopee, Monee)",
+   "market": "SG",
+   "segment": "digital_native",
+   "scale_band": 5,
+   "aikido_status": "prospect",
+   "regime": "listed",
+   "news_query": "Sea Limited Shopee engineering"
+  },
+  {
+   "id": "propertyguru",
+   "name": "PropertyGuru",
+   "market": "SG",
+   "segment": "digital_native",
+   "scale_band": 3,
+   "aikido_status": "customer_named",
+   "regime": "pdpa",
+   "news_query": "PropertyGuru",
+   "notes": "Named Aikido customer in Series C press (Dec 2026). Expansion and reference account."
+  },
+  {
+   "id": "osome",
+   "name": "Osome",
+   "market": "SG",
+   "segment": "b2b_saas",
+   "scale_band": 2,
+   "aikido_status": "customer_named",
+   "regime": "soc2_iso",
+   "news_query": "Osome",
+   "notes": "Named Aikido customer in Series C press (Dec 2026)."
+  },
+  {
+   "id": "pelago",
+   "name": "Pelago by Singapore Airlines",
+   "market": "SG",
+   "segment": "digital_native",
+   "scale_band": 2,
+   "aikido_status": "customer_named",
+   "regime": "pdpa",
+   "news_query": "Pelago by Singapore Airlines",
+   "notes": "Named Aikido customer in Series C press (Dec 2026). Opens the door to the wider SIA group."
+  },
+  {
+   "id": "carousell",
+   "name": "Carousell",
+   "market": "SG",
+   "segment": "digital_native",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "Carousell"
+  },
+  {
+   "id": "ninjavan",
+   "name": "Ninja Van",
+   "market": "SG",
+   "segment": "digital_native",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "Ninja Van"
+  },
+  {
+   "id": "carro",
+   "name": "Carro",
+   "market": "SG",
+   "segment": "digital_native",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "Carro"
+  },
+  {
+   "id": "airwallex_sg",
+   "name": "Airwallex (Singapore hub)",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Airwallex (Singapore hub)",
+   "notes": "Global HQ in Australia but a major Singapore hub; likely mature security stack. Enterprise motion."
+  },
+  {
+   "id": "ant_intl",
+   "name": "Ant International",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 5,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Ant International",
+   "notes": "Very large in-house engineering; expect long cycle. Worth a land in one product unit."
+  },
+  {
+   "id": "mari",
+   "name": "MariBank",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "MariBank"
+  },
+  {
+   "id": "gxs",
+   "name": "GXS Bank",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "GXS Bank"
+  },
+  {
+   "id": "trust",
+   "name": "Trust Bank",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Trust Bank"
+  },
+  {
+   "id": "fundingsoc",
+   "name": "Funding Societies",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Funding Societies"
+  },
+  {
+   "id": "aspire",
+   "name": "Aspire",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Aspire"
+  },
+  {
+   "id": "nium",
+   "name": "Nium",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Nium"
+  },
+  {
+   "id": "thunes",
+   "name": "Thunes",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Thunes"
+  },
+  {
+   "id": "atome",
+   "name": "Advance Intelligence Group (Atome)",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Atome Advance Intelligence Group"
+  },
+  {
+   "id": "stashaway",
+   "name": "StashAway",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "StashAway"
+  },
+  {
+   "id": "endowus",
+   "name": "Endowus",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Endowus"
+  },
+  {
+   "id": "syfe",
+   "name": "Syfe",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "Syfe"
+  },
+  {
+   "id": "ipid",
+   "name": "IPID",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 1,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "IPID",
+   "notes": "Payment-fraud and account-validation infrastructure: security is the product."
+  },
+  {
+   "id": "cardup",
+   "name": "CardUp",
+   "market": "SG",
+   "segment": "fintech",
+   "scale_band": 1,
+   "aikido_status": "prospect",
+   "regime": "mas_trm",
+   "news_query": "CardUp"
+  },
+  {
+   "id": "dtcpay",
+   "name": "dtcpay",
+   "market": "SG",
+   "segment": "crypto",
+   "scale_band": 1,
+   "aikido_status": "prospect",
+   "regime": "mas_dpt",
+   "news_query": "dtcpay"
+  },
+  {
+   "id": "metacomp",
+   "name": "MetaComp",
+   "market": "SG",
+   "segment": "crypto",
+   "scale_band": 1,
+   "aikido_status": "prospect",
+   "regime": "mas_dpt",
+   "news_query": "MetaComp"
+  },
+  {
+   "id": "goto",
+   "name": "GoTo Group",
+   "market": "ID",
+   "segment": "digital_native",
+   "scale_band": 5,
+   "aikido_status": "prospect",
+   "regime": "listed",
+   "news_query": "GoTo Group"
+  },
+  {
+   "id": "bukalapak",
+   "name": "Bukalapak",
+   "market": "ID",
+   "segment": "digital_native",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "listed",
+   "news_query": "Bukalapak"
+  },
+  {
+   "id": "traveloka",
+   "name": "Traveloka",
+   "market": "ID",
+   "segment": "digital_native",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "Traveloka"
+  },
+  {
+   "id": "blibli",
+   "name": "Blibli",
+   "market": "ID",
+   "segment": "digital_native",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "listed",
+   "news_query": "Blibli"
+  },
+  {
+   "id": "xendit",
+   "name": "Xendit",
+   "market": "ID",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "ojk_bi",
+   "news_query": "Xendit"
+  },
+  {
+   "id": "kredivo",
+   "name": "Kredivo",
+   "market": "ID",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "ojk_bi",
+   "news_query": "Kredivo"
+  },
+  {
+   "id": "ajaib",
+   "name": "Ajaib",
+   "market": "ID",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "ojk_bi",
+   "news_query": "Ajaib"
+  },
+  {
+   "id": "pluang",
+   "name": "Pluang",
+   "market": "ID",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "ojk_bi",
+   "news_query": "Pluang"
+  },
+  {
+   "id": "jago",
+   "name": "Bank Jago",
+   "market": "ID",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "ojk_bi",
+   "news_query": "Bank Jago"
+  },
+  {
+   "id": "dana",
+   "name": "DANA Indonesia",
+   "market": "ID",
+   "segment": "fintech",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "ojk_bi",
+   "news_query": "DANA Indonesia"
+  },
+  {
+   "id": "mekari",
+   "name": "Mekari",
+   "market": "ID",
+   "segment": "b2b_saas",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "soc2_iso",
+   "news_query": "Mekari"
+  },
+  {
+   "id": "faspay",
+   "name": "Faspay",
+   "market": "ID",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "customer_named",
+   "regime": "ojk_bi",
+   "news_query": "Faspay",
+   "notes": "Public Aikido case study: Jakarta payment gateway, 30 developers, tried Checkmarx and Snyk first. Use as the Indonesian payments reference."
+  },
+  {
+   "id": "petrosea",
+   "name": "Petrosea",
+   "market": "ID",
+   "segment": "enterprise",
+   "scale_band": 2,
+   "aikido_status": "customer_named",
+   "regime": "listed",
+   "news_query": "Petrosea",
+   "notes": "Public Aikido case study: replaced Checkmarx and SonarQube, cut compliance reporting time by at least 80%."
+  },
+  {
+   "id": "boost",
+   "name": "Boost (Axiata)",
+   "market": "MY",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "bnm_rmit",
+   "news_query": "Boost (Axiata)"
+  },
+  {
+   "id": "tng",
+   "name": "TNG Digital (Touch 'n Go eWallet)",
+   "market": "MY",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "bnm_rmit",
+   "news_query": "TNG Digital (Touch 'n Go eWallet)"
+  },
+  {
+   "id": "ryt",
+   "name": "Ryt Bank",
+   "market": "MY",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bnm_rmit",
+   "news_query": "Ryt Bank"
+  },
+  {
+   "id": "aeonbank",
+   "name": "AEON Bank Malaysia",
+   "market": "MY",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bnm_rmit",
+   "news_query": "AEON Bank Malaysia"
+  },
+  {
+   "id": "ipay88",
+   "name": "iPay88",
+   "market": "MY",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bnm_rmit",
+   "news_query": "iPay88"
+  },
+  {
+   "id": "carsome",
+   "name": "Carsome",
+   "market": "MY",
+   "segment": "digital_native",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "Carsome"
+  },
+  {
+   "id": "storehub",
+   "name": "StoreHub",
+   "market": "MY",
+   "segment": "b2b_saas",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "soc2_iso",
+   "news_query": "StoreHub"
+  },
+  {
+   "id": "globe",
+   "name": "Globe Telecom",
+   "market": "PH",
+   "segment": "enterprise",
+   "scale_band": 5,
+   "aikido_status": "customer_named",
+   "regime": "listed",
+   "news_query": "Globe Telecom",
+   "notes": "Named Aikido customer in Series C press (Dec 2026). Land-and-expand across Globe group units."
+  },
+  {
+   "id": "gcash",
+   "name": "GCash (Mynt)",
+   "market": "PH",
+   "segment": "fintech",
+   "scale_band": 5,
+   "aikido_status": "prospect",
+   "regime": "bsp",
+   "news_query": "GCash Mynt"
+  },
+  {
+   "id": "maya",
+   "name": "Maya",
+   "market": "PH",
+   "segment": "fintech",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "bsp",
+   "news_query": "Maya"
+  },
+  {
+   "id": "gotyme",
+   "name": "GoTyme Bank",
+   "market": "PH",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "bsp",
+   "news_query": "GoTyme Bank"
+  },
+  {
+   "id": "tonik",
+   "name": "Tonik",
+   "market": "PH",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bsp",
+   "news_query": "Tonik"
+  },
+  {
+   "id": "paymongo",
+   "name": "PayMongo",
+   "market": "PH",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bsp",
+   "news_query": "PayMongo"
+  },
+  {
+   "id": "sprout",
+   "name": "Sprout Solutions",
+   "market": "PH",
+   "segment": "b2b_saas",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "soc2_iso",
+   "news_query": "Sprout Solutions"
+  },
+  {
+   "id": "coinsph",
+   "name": "Coins.ph",
+   "market": "PH",
+   "segment": "crypto",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bsp",
+   "news_query": "Coins.ph"
+  },
+  {
+   "id": "lmwn",
+   "name": "LINE MAN Wongnai",
+   "market": "TH",
+   "segment": "digital_native",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "LINE MAN Wongnai"
+  },
+  {
+   "id": "ascend",
+   "name": "Ascend Money (TrueMoney)",
+   "market": "TH",
+   "segment": "fintech",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "bot",
+   "news_query": "Ascend Money (TrueMoney)"
+  },
+  {
+   "id": "agoda",
+   "name": "Agoda",
+   "market": "TH",
+   "segment": "digital_native",
+   "scale_band": 5,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "Agoda",
+   "notes": "Large Bangkok engineering hub; part of Booking Holdings, so global tool choices may apply."
+  },
+  {
+   "id": "opn",
+   "name": "Opn (Omise)",
+   "market": "TH",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bot",
+   "news_query": "Opn (Omise)"
+  },
+  {
+   "id": "roojai",
+   "name": "Roojai",
+   "market": "TH",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "bot",
+   "news_query": "Roojai",
+   "notes": "Digital insurer; insurance regulator (OIC) rather than BOT applies."
+  },
+  {
+   "id": "salaryhero",
+   "name": "Salary Hero",
+   "market": "TH",
+   "segment": "fintech",
+   "scale_band": 1,
+   "aikido_status": "prospect",
+   "regime": "bot",
+   "news_query": "Salary Hero"
+  },
+  {
+   "id": "bitkub",
+   "name": "Bitkub",
+   "market": "TH",
+   "segment": "crypto",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "bot",
+   "news_query": "Bitkub",
+   "notes": "Thai SEC regulates digital-asset exchanges."
+  },
+  {
+   "id": "momo",
+   "name": "MoMo",
+   "market": "VN",
+   "segment": "fintech",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "sbv",
+   "news_query": "MoMo"
+  },
+  {
+   "id": "vnpay",
+   "name": "VNPay",
+   "market": "VN",
+   "segment": "fintech",
+   "scale_band": 4,
+   "aikido_status": "prospect",
+   "regime": "sbv",
+   "news_query": "VNPay"
+  },
+  {
+   "id": "zalopay",
+   "name": "ZaloPay",
+   "market": "VN",
+   "segment": "fintech",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "sbv",
+   "news_query": "ZaloPay"
+  },
+  {
+   "id": "tiki",
+   "name": "Tiki",
+   "market": "VN",
+   "segment": "digital_native",
+   "scale_band": 3,
+   "aikido_status": "prospect",
+   "regime": "pdpa",
+   "news_query": "Tiki"
+  },
+  {
+   "id": "kiotviet",
+   "name": "KiotViet",
+   "market": "VN",
+   "segment": "b2b_saas",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "soc2_iso",
+   "news_query": "KiotViet"
+  },
+  {
+   "id": "timo",
+   "name": "Timo",
+   "market": "VN",
+   "segment": "fintech",
+   "scale_band": 2,
+   "aikido_status": "prospect",
+   "regime": "sbv",
+   "news_query": "Timo"
+  }
+ ],
+ "triggers": [
+  {
+   "account": "ajaib",
+   "date": "2026-08-15",
+   "type": "funding",
+   "title": "Ajaib raised a $270M Series C (August 2026)",
+   "source": "https://www.crowdfundinsider.com/2026/10/319070-southeast-asia-fintech-funding-triples-to-2-3bn-as-mega-rounds-dominate/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "airwallex_sg",
+   "date": "2026-06-15",
+   "type": "funding",
+   "title": "Airwallex raised a $320M Series H (June 2026)",
+   "source": "https://www.crowdfundinsider.com/?p=324122",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "airwallex_sg",
+   "date": "2026-11-12",
+   "type": "expansion",
+   "title": "Airwallex announced an S$2B Singapore investment plan",
+   "source": "https://fintechnews.sg/funding/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "ant_intl",
+   "date": "2026-07-15",
+   "type": "funding",
+   "title": "Ant International raised $1.2B (July 2026)",
+   "source": "https://www.crowdfundinsider.com/?p=324122",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "gcash",
+   "date": "2026-10-15",
+   "type": "expansion",
+   "title": "Mynt (GCash) listed in October 2026 at about a $6.7B market cap",
+   "source": "https://www.crowdfundinsider.com/?p=324122",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "mari",
+   "date": "2026-01-19",
+   "type": "funding",
+   "title": "Sea injected new capital into MariBank; it is expanding into SME lending",
+   "source": "https://ibsintelligence.com/ibsi-news/maribank-secures-75m-to-support-digital-banking-expansion/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "roojai",
+   "date": "2026-11-16",
+   "type": "funding",
+   "title": "Roojai secured up to $35M debt facility from Lendable",
+   "source": "https://fintechnews.sg/funding/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "salaryhero",
+   "date": "2026-10-14",
+   "type": "funding",
+   "title": "Salary Hero raised a $7.6M Series A",
+   "source": "https://fintechnews.sg/funding/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "metacomp",
+   "date": "2026-11-19",
+   "type": "funding",
+   "title": "MetaComp raised about $10M, lifting its Pre-A to $45M",
+   "source": "https://fintechnews.sg/funding/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "dtcpay",
+   "date": "2026-09-18",
+   "type": "funding",
+   "title": "dtcpay expanded its Series A to $25M (SBI Group)",
+   "source": "https://fintechnews.sg/funding/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "ipid",
+   "date": "2026-09-25",
+   "type": "funding",
+   "title": "IPID raised a $16M Series A led by Foundation Capital",
+   "source": "https://www.dealstreetasia.com/stories/sg-fintech-startup-ipid-raises-16m-in-series-a-funding-497091",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "cardup",
+   "date": "2026-11-20",
+   "type": "funding",
+   "title": "Paytm's Singapore unit took a 19.1% stake in CardUp",
+   "source": "https://fintechnews.sg/funding/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "faspay",
+   "date": "2026-12-01",
+   "type": "aikido_reference",
+   "title": "Published Aikido customer story (tried Checkmarx and Snyk first)",
+   "source": "https://www.aikido.dev/customer-story/faspay",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "petrosea",
+   "date": "2026-12-01",
+   "type": "aikido_reference",
+   "title": "Published Aikido customer story (replaced Checkmarx and SonarQube)",
+   "source": "https://www.aikido.dev/customer-story/petrosea",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "faspay",
+   "date": "2026-12-01",
+   "type": "competitor_signal",
+   "title": "Evaluated Checkmarx and Snyk before choosing Aikido",
+   "source": "https://www.aikido.dev/customer-story/faspay",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "propertyguru",
+   "date": "2026-12-03",
+   "type": "aikido_reference",
+   "title": "Named as an Aikido customer in Series C coverage",
+   "source": "https://technode.global/2026/12/03/belgian-cybersecurity-firm-aikido-raises-370m-at-4b-valuation-expands-in-asia/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "globe",
+   "date": "2026-12-03",
+   "type": "aikido_reference",
+   "title": "Named as an Aikido customer in Series C coverage",
+   "source": "https://technode.global/2026/12/03/belgian-cybersecurity-firm-aikido-raises-370m-at-4b-valuation-expands-in-asia/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "osome",
+   "date": "2026-12-03",
+   "type": "aikido_reference",
+   "title": "Named as an Aikido customer in Series C coverage",
+   "source": "https://technode.global/2026/12/03/belgian-cybersecurity-firm-aikido-raises-370m-at-4b-valuation-expands-in-asia/",
+   "origin": "verified_seed"
+  },
+  {
+   "account": "pelago",
+   "date": "2026-12-03",
+   "type": "aikido_reference",
+   "title": "Named as an Aikido customer in Series C coverage",
+   "source": "https://technode.global/2026/12/03/belgian-cybersecurity-firm-aikido-raises-370m-at-4b-valuation-expands-in-asia/",
+   "origin": "verified_seed"
+  }
+ ]
+}

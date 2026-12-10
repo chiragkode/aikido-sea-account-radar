@@ -1,0 +1,4 @@
+name: unpack
+on: push
+permissions: {contents: write}
+jobs: {unpack: {runs-on: ubuntu-latest, steps: [{uses: actions/checkout@v4}, {run: "z=$(ls upload-*.zip); unzip -o $z; git rm -q $z .github/workflows/unpack.yml; git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'; git add -A; git commit -m 'Add Aikido SEA account radar'; git push"}]}}
